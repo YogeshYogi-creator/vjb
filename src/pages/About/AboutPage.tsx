@@ -4,11 +4,11 @@ import { ShieldCheck, Info, Heart, Award } from 'lucide-react';
 
 export const AboutPage: React.FC = () => {
   return (
-    <Box sx={{ p: 4, height: '100%', overflowY: 'auto', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-      <Card sx={{ maxWidth: 640, borderRadius: 3, p: 2 }}>
-        <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
+    <Box sx={{ display: 'flex', justifyContent: 'center', alignItems: 'center', height: '100%', p: 4 }}>
+      <Card sx={{ maxWidth: 640, borderRadius: 3 }}>
+        <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 3, p: 6 }}>
           <Box sx={{ textAlign: 'center' }}>
-            <Typography variant="h4" sx={{ fontWeight: 800, fontFamily: "'Outfit', sans-serif", color: 'primary.main', mb: 0.5 }}>
+            <Typography variant="h4" sx={{ fontWeight: 800, color: 'primary.main', mb: 0.5 }}>
               VJB Docs
             </Typography>
             <Typography variant="subtitle2" color="text.secondary">

@@ -153,10 +153,10 @@ export const UploadPage: React.FC = () => {
   };
 
   return (
-    <Box sx={{ p: 4, height: '100%', overflowY: 'auto' }}>
+    <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 4 }}>
       {/* Title */}
-      <Box sx={{ mb: 4 }}>
-        <Typography variant="h4" sx={{ fontWeight: 800, mb: 1, fontFamily: "'Outfit', sans-serif" }}>
+      <Box>
+        <Typography variant="h4" sx={{ fontWeight: 800, mb: 1 }}>
           Import Student Records
         </Typography>
         <Typography variant="body2" color="text.secondary">
@@ -168,7 +168,7 @@ export const UploadPage: React.FC = () => {
         {/* Left Column - Import Tool */}
         <Grid size={{xs: 12, lg: 7}}>
           <Card>
-            <CardContent sx={{ p: 4 }}>
+            <CardContent sx={{ p: 6 }}>
               {!filePath ? (
                 // Dropzone Area
                 <Box
@@ -294,7 +294,7 @@ export const UploadPage: React.FC = () => {
         <Grid size={{xs: 12, lg: 5}}>
           {/* History Card */}
           <Card sx={{ mb: 3 }}>
-            <CardContent>
+            <CardContent sx={{ p: 4 }}>
               <Typography variant="h6" sx={{ fontWeight: 700, mb: 2, display: 'flex', alignItems: 'center', gap: 1 }}>
                 <Calendar size={18} /> Upload History
               </Typography>
@@ -349,7 +349,7 @@ export const UploadPage: React.FC = () => {
 
           {/* Import Checklist Guidelines */}
           <Card>
-            <CardContent>
+            <CardContent sx={{ p: 4 }}>
               <Typography variant="h6" sx={{ fontWeight: 700, mb: 2, display: 'flex', alignItems: 'center', gap: 1 }}>
                 <HelpCircle size={18} /> Data Guidelines
               </Typography>

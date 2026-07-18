@@ -118,10 +118,10 @@ export const SettingsPage: React.FC = () => {
   };
 
   return (
-    <Box sx={{ p: 4, height: '100%', overflowY: 'auto' }}>
+    <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 4 }}>
       {/* Title */}
-      <Box sx={{ mb: 4 }}>
-        <Typography variant="h4" sx={{ fontWeight: 800, mb: 1, fontFamily: "'Outfit', sans-serif" }}>
+      <Box>
+        <Typography variant="h4" sx={{ fontWeight: 800, mb: 1 }}>
           Settings & Utilities
         </Typography>
         <Typography variant="body2" color="text.secondary">
@@ -135,7 +135,7 @@ export const SettingsPage: React.FC = () => {
           <Stack spacing={4}>
             {/* Preferences */}
             <Card>
-              <CardContent sx={{ p: 3 }}>
+              <CardContent sx={{ p: 4 }}>
                 <Typography variant="h6" sx={{ fontWeight: 700, mb: 2, display: 'flex', alignItems: 'center', gap: 1 }}>
                   <Settings size={18} /> Application Preferences
                 </Typography>
@@ -161,7 +161,7 @@ export const SettingsPage: React.FC = () => {
 
             {/* SQLite Management */}
             <Card>
-              <CardContent sx={{ p: 3 }}>
+              <CardContent sx={{ p: 4 }}>
                 <Typography variant="h6" sx={{ fontWeight: 700, mb: 2, display: 'flex', alignItems: 'center', gap: 1 }}>
                   <Database size={18} /> SQLite Database Administration
                 </Typography>

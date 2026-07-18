@@ -373,11 +373,11 @@ export const StudentsPage: React.FC<StudentsPageProps> = ({ onNavigate }) => {
   };
 
   return (
-    <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%', width: '100%' }}>
+    <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%', width: '100%', gap: 3 }}>
       {/* Top Header Panel */}
-      <Box sx={{ px: 4, pt: 4, pb: 2, borderBottom: `1px solid`, borderColor: 'divider', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <Box>
-          <Typography variant="h4" sx={{ fontWeight: 800, fontFamily: "'Outfit', sans-serif" }}>
+      <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 3 }}>
+        <Box sx={{ display: 'flex', flexDirection: 'column', gap: 0.5 }}>
+          <Typography variant="h4" sx={{ fontWeight: 800, mb: 1 }}>
             Student Management
           </Typography>
           <Typography variant="body2" color="text.secondary">
@@ -385,7 +385,7 @@ export const StudentsPage: React.FC<StudentsPageProps> = ({ onNavigate }) => {
           </Typography>
         </Box>
 
-        <Box sx={{ display: 'flex', gap: 1.5 }}>
+        <Box sx={{ display: 'flex', gap: 2, flexWrap: 'wrap', justifyContent: 'flex-end', alignSelf: 'center' }}>
           <Button
             variant="outlined"
             startIcon={<SlidersHorizontal size={16} />}
@@ -411,6 +411,10 @@ export const StudentsPage: React.FC<StudentsPageProps> = ({ onNavigate }) => {
           >
             Export All Filtered
           </Button>
+
+          <Button onClick={() => toast.success('Test Button Clicked!')}>
+            Test Button
+          </Button>
         </Box>
       </Box>
 
@@ -430,7 +434,7 @@ export const StudentsPage: React.FC<StudentsPageProps> = ({ onNavigate }) => {
             }}
           >
             {/* Header */}
-            <Box sx={{ p: 2.5, display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `1px solid`, borderColor: 'divider' }}>
+            <Box sx={{ p: 3, display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `1px solid`, borderColor: 'divider' }}>
               <Typography variant="subtitle1" sx={{ fontWeight: 700, display: 'flex', alignItems: 'center', gap: 1 }}>
                 <Filter size={18} /> Advanced Filters
               </Typography>
@@ -441,7 +445,7 @@ export const StudentsPage: React.FC<StudentsPageProps> = ({ onNavigate }) => {
 
             {/* Presets List */}
             {presets.length > 0 && (
-              <Box sx={{ p: 2, borderBottom: `1px solid`, borderColor: 'divider' }}>
+              <Box sx={{ p: 3, borderBottom: `1px solid`, borderColor: 'divider' }}>
                 <Typography variant="caption" color="text.secondary" sx={{ fontWeight: 600, mb: 1, display: 'block' }}>
                   SAVED PRESETS
                 </Typography>
@@ -462,7 +466,7 @@ export const StudentsPage: React.FC<StudentsPageProps> = ({ onNavigate }) => {
             )}
 
             {/* Filter Inputs Container */}
-            <Box sx={{ flexGrow: 1, overflowY: 'auto', p: 2.5, display: 'flex', flexDirection: 'column', gap: 2.5 }}>
+            <Box sx={{ flexGrow: 1, overflowY: 'auto', p: 3, display: 'flex', flexDirection: 'column', gap: 3 }}>
               {/* Global search */}
               <TextField
                 label="Global Search"
@@ -674,11 +678,11 @@ export const StudentsPage: React.FC<StudentsPageProps> = ({ onNavigate }) => {
 
           {/* Bulk Action Toolbar */}
           {selectedIds.length > 0 && (
-            <Paper variant="outlined" sx={{ p: 2, display: 'flex', justifyContent: 'space-between', alignItems: 'center', bgcolor: 'primary.light', borderColor: 'primary.main', borderRadius: 2 }}>
+            <Paper variant="outlined" sx={{ p: 3, display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 2, bgcolor: 'primary.light', borderColor: 'primary.main', borderRadius: 2 }}>
               <Typography variant="body2" sx={{ fontWeight: 600, color: 'primary.contrastText' }}>
                 {selectedIds.length} Students Selected
               </Typography>
-              <Box sx={{ display: 'flex', gap: 1.5 }}>
+              <Box sx={{ display: 'flex', gap: 2 }}>
                 <Button
                   variant="contained"
                   color="secondary"

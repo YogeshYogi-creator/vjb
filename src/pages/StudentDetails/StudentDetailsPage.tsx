@@ -324,7 +324,7 @@ ${values.remarks || 'No remarks.'}
   };
 
   return (
-    <Box sx={{ p: 4, height: '100%', overflowY: 'auto' }} className="printable-area">
+    <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 4, p: 0 }} className="printable-area">
       {/* Print CSS Inject */}
       <style>
         {`
@@ -350,11 +350,11 @@ ${values.remarks || 'No remarks.'}
       </style>
 
       {/* Action Header */}
-      <Box className="no-print" sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 4 }}>
+      <Box className="no-print" sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', px: 4, pt: 4 }}>
         <Button startIcon={<ArrowLeft size={16} />} onClick={onBack} variant="text">
           Back to Students
         </Button>
-        <Box sx={{ display: 'flex', gap: 1 }}>
+        <Box sx={{ display: 'flex', gap: 2 }}>
           <IconButton onClick={handleToggleFavorite} sx={{ color: isFavorite ? 'warning.main' : 'text.disabled' }}>
             <Star size={20} fill={isFavorite ? 'currentColor' : 'none'} />
           </IconButton>
@@ -381,13 +381,13 @@ ${values.remarks || 'No remarks.'}
 
       {/* Main Student Profile Card */}
       <form onSubmit={handleSubmit(onSubmit)}>
-        <Grid container spacing={4}>
+        <Grid container spacing={4} sx={{ px: 4 }}>
           {/* Left Column: Picture and Documents checklist */}
           <Grid size={{xs: 12, md: 4}} className="no-print">
             <Stack spacing={4}>
               {/* Photo Box */}
-              <Card sx={{ textAlign: 'center', p: 3, position: 'relative' }}>
-                <Box sx={{ display: 'flex', justifyContent: 'center', mb: 2 }}>
+              <Card sx={{ textAlign: 'center', p: 4, position: 'relative' }}>
+                <Box sx={{ display: 'flex', justifyContent: 'center', mb: 3 }}>
                   <Box sx={{ position: 'relative' }}>
                     <Avatar
                       src={photoPath || undefined}
@@ -472,8 +472,8 @@ ${values.remarks || 'No remarks.'}
 
           {/* Right Column: Profile data forms */}
           <Grid size={{xs: 12, md: 8}}>
-            <Card sx={{ p: 1 }}>
-              <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+            <Card>
+              <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 4, p: 4 }}>
                 {/* Print Header */}
                 <Box sx={{ display: 'none', textAlign: 'center', pb: 2, borderBottom: '2px solid black' }} className="printable-only">
                   <Typography variant="h4" sx={{ fontWeight: 800 }}>VJB SCHOOL DETAILS</Typography>
@@ -485,9 +485,9 @@ ${values.remarks || 'No remarks.'}
                   <Typography variant="subtitle1" sx={{ fontWeight: 700, mb: 2, color: 'primary.main' }}>
                     Student Information
                   </Typography>
-                  <Divider sx={{ mb: 2.5 }} />
+                  <Divider sx={{ mb: 3 }} />
 
-                  <Grid container spacing={2.5}>
+                  <Grid container spacing={3}>
                     <Grid size={{xs: 12, sm: 6}}>
                       <Controller
                         name="name"
@@ -692,7 +692,7 @@ ${values.remarks || 'No remarks.'}
                   <Typography variant="subtitle1" sx={{ fontWeight: 700, mb: 2, color: 'primary.main' }}>
                     Address Information
                   </Typography>
-                  <Divider sx={{ mb: 2.5 }} />
+                  <Divider sx={{ mb: 3 }} />
 
                   <Grid container spacing={2.5}>
                     <Grid size={{xs: 12, sm: 3}}>
@@ -838,7 +838,7 @@ ${values.remarks || 'No remarks.'}
                   <Typography variant="subtitle1" sx={{ fontWeight: 700, mb: 2, color: 'primary.main' }}>
                     Additional Remarks
                   </Typography>
-                  <Divider sx={{ mb: 2.5 }} />
+                  <Divider sx={{ mb: 3 }} />
                   <Controller
                     name="remarks"
                     control={control}

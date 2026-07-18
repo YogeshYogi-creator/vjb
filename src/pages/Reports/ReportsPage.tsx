@@ -127,10 +127,10 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
   };
 
   return (
-    <Box sx={{ p: 4, height: '100%', overflowY: 'auto' }}>
+    <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 4 }}>
       {/* Title */}
-      <Box sx={{ mb: 4 }}>
-        <Typography variant="h4" sx={{ fontWeight: 800, mb: 1, fontFamily: "'Outfit', sans-serif" }}>
+      <Box>
+        <Typography variant="h4" sx={{ fontWeight: 800, mb: 1 }}>
           Reports & Compliance
         </Typography>
         <Typography variant="body2" color="text.secondary">
@@ -143,7 +143,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
         {/* School Financial Summary */}
         <Grid size={12}>
           <Card>
-            <CardContent>
+            <CardContent sx={{ p: 4 }}>
               <Typography variant="h6" sx={{ fontWeight: 700, mb: 2, display: 'flex', alignItems: 'center', gap: 1 }}>
                 <Landmark size={20} color={theme.palette.primary.main} /> Financial Summary (By School)
               </Typography>
@@ -215,7 +215,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
         {/* Left Col: Class Report */}
         <Grid size={{xs: 12, md: 5}}>
           <Card sx={{ height: '100%' }}>
-            <CardContent>
+            <CardContent sx={{ p: 4 }}>
               <Typography variant="h6" sx={{ fontWeight: 700, mb: 2, display: 'flex', alignItems: 'center', gap: 1 }}>
                 <Receipt size={20} color={theme.palette.secondary.main} /> Financials (By Class)
               </Typography>
@@ -267,7 +267,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
         {/* Right Col: Document compliance matrix */}
         <Grid size={{xs: 12, md: 7}}>
           <Card sx={{ height: '100%' }}>
-            <CardContent>
+            <CardContent sx={{ p: 4 }}>
               <Typography variant="h6" sx={{ fontWeight: 700, mb: 2, display: 'flex', alignItems: 'center', gap: 1 }}>
                 <ShieldCheck size={20} color="green" /> Documents Compliance Auditor
               </Typography>

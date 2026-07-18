@@ -115,10 +115,10 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigate }) => {
   };
 
   return (
-    <Box sx={{ p: 4, height: '100%', overflowY: 'auto' }}>
+    <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 4 }}>
       {/* Title */}
-      <Box sx={{ mb: 4 }}>
-        <Typography variant="h4" sx={{ fontWeight: 800, mb: 1, fontFamily: "'Outfit', sans-serif" }}>
+      <Box>
+        <Typography variant="h4" sx={{ fontWeight: 800, mb: 1 }}>
           Welcome back to VJB Docs
         </Typography>
         <Typography variant="body2" color="text.secondary">
@@ -127,7 +127,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigate }) => {
       </Box>
 
       {/* KPI Cards */}
-      <Grid container spacing={3} sx={{ mb: 4 }}>
+      <Grid container spacing={3}>
         {/* KPI 1 */}
         <Grid size={{xs: 12, sm: 6, md: 3}}>
           <Card sx={{ borderLeft: `4px solid ${theme.palette.primary.main}` }}>
@@ -417,7 +417,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigate }) => {
                 </List>
               )}
             </CardContent>
-            <Box sx={{ p: 2, borderTop: `1px solid ${theme.palette.divider}`, display: 'flex', justifyContent: 'flex-end' }}>
+            <Box sx={{ p: 3, borderTop: `1px solid ${theme.palette.divider}`, display: 'flex', justifyContent: 'flex-end' }}>
               <Button size="small" endIcon={<ArrowRight size={14} />} onClick={() => onNavigate('settings')}>
                 View System Settings
               </Button>

@@ -132,7 +132,7 @@ function AppContent() {
   };
 
   return (
-    <Box sx={{ display: 'flex', height: '100vh', width: '100vw', padding: '5px', overflow: 'hidden' }}>
+    <Box sx={{ display: 'flex', height: '100vh', width: '100vw', overflow: 'hidden' }}>
       {/* Sidebar Navigation */}
       <Drawer
         variant="permanent"
@@ -152,11 +152,11 @@ function AppContent() {
         }}
       >
         {/* Sidebar Logo Header */}
-        <Box sx={{ p: 3, display: 'flex', alignItems: 'center', gap: 1.5, borderBottom: '1px solid', borderColor: 'divider' }}>
-          <Box sx={{ p: 1, borderRadius: 2, bgcolor: 'primary.main', color: 'white', display: 'flex' }}>
+        <Box sx={{ p: 3, display: 'flex', alignItems: 'center', gap: 2, borderBottom: '1px solid', borderColor: 'divider' }}>
+          <Box sx={{ p: 1.25, borderRadius: 2.5, bgcolor: 'primary.main', color: 'white', display: 'flex', flexShrink: 0 }}>
             <BookOpen size={22} />
           </Box>
-          <Typography variant="h5" sx={{ fontWeight: 850, letterSpacing: -0.5, fontFamily: "'Outfit', sans-serif" }}>
+          <Typography variant="h5" sx={{ fontWeight: 800, letterSpacing: -0.5 }}>
             VJB Docs
           </Typography>
         </Box>
@@ -206,7 +206,7 @@ function AppContent() {
       <Box sx={{ flexGrow: 1, display: 'flex', flexDirection: 'column', height: '100%', overflow: 'hidden', backgroundColor: 'background.default' }}>
         {/* Top AppBar */}
         <AppBar position="static" className="no-print">
-          <Toolbar sx={{ display: 'flex', justifyContent: 'space-between', px: { xs: 2, md: 4 } }}>
+          <Toolbar sx={{ display: 'flex', justifyContent: 'space-between', px: 4, py: 2 }}>
             {/* Breadcrumb Navigation */}
             <Breadcrumbs separator="/" sx={{ color: 'text.secondary', fontSize: '0.85rem' }}>
               <Link
@@ -257,7 +257,7 @@ function AppContent() {
         </AppBar>
 
         {/* Render Active View */}
-        <Box sx={{ flexGrow: 1, overflow: 'hidden', position: 'relative' }}>
+        <Box sx={{ flexGrow: 1, overflow: 'auto', position: 'relative', p: 4 }}>
           {renderActivePage()}
         </Box>
       </Box>
