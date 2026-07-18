@@ -117,6 +117,7 @@ export const UploadPage: React.FC = () => {
   const handleImport = async () => {
     // Validate required fields
     const missingRequired = DB_FIELDS.filter((f) => f.required && !columnMap[f.key]);
+    console.log({missingRequired});
     if (missingRequired.length > 0) {
       toast.error(`Please map required field: ${missingRequired.map((f) => f.label).join(', ')}`);
       return;

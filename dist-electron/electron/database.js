@@ -250,6 +250,7 @@ function getStudent(id) {
 // Create/Update Student
 function saveStudent(student) {
     const timestamp = new Date().toISOString();
+    console.log(student);
     if (student.id) {
         // Update
         const stmt = db.prepare(`

@@ -231,7 +231,7 @@ export const SettingsPage: React.FC = () => {
                     <TableBody>
                       {logs.map((log) => (
                         <TableRow key={log.id} hover>
-                          <TableCell>
+                          <TableCell sx={{ display: "flex", flexDirection: "column", gap: 3 }}>
                             <Typography variant="body2" sx={{ fontWeight: 600 }}>
                               {log.details}
                             </Typography>
